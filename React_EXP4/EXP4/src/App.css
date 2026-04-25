@@ -1,0 +1,50 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  background-color: #f0f2f5;
+  min-height: 100vh;
+}
+h1 {
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.student-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  margin: 15px;
+  width: 350px;
+  text-align: center;
+  transition: transform 0.2s ease-in-out;
+  border: 1px solid #e0e0e0;
+}
+
+
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+.student-card h3 {
+  color: #007bff; 
+  margin-bottom: 10px;
+  font-size: 1.5rem;
+}
+
+.student-card p {
+  color: #555;
+  font-size: 1.1rem;
+  margin: 5px 0;
+}
+
+.label {
+  font-weight: bold;
+  color: #222;
+}
